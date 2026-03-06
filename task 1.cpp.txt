@@ -1,0 +1,40 @@
+//L1S25BSCS0127- UMEMA IQBAL
+#include<iostream>
+using namespace std;
+class Book
+{
+public:
+	char title[50];
+	char author[50];
+	float price;
+
+	void displayInfo() {
+		cout << "Title: " << title << endl;
+		cout << "Author: " << author << endl;
+		cout << "Price: " << price << endl;
+		cout << endl;
+	}
+};
+int main()
+{
+	Book book1, book2;
+	cout << "Enter title of Book 1: ";
+	cin.getline(book1.title, 50);
+	cout << "Enter author of Book 1: ";
+	cin.getline(book1.author, 50);
+	cout << "Enter price of Book 1: ";
+	cin >> book1.price;
+	cin.ignore(); 
+	cout << endl;
+	cout << "Enter title of Book 2: ";
+	cin.getline(book2.title, 50);
+	cout << "Enter author of Book 2: ";
+	cin.getline(book2.author, 50);
+	cout << "Enter price of Book 2: ";
+	cin >> book2.price;
+	cout << "\nBook 1 Details:\n";
+	book1.displayInfo();
+	cout << "Book 2 Details:\n";
+	book2.displayInfo();
+	return 0;
+}
